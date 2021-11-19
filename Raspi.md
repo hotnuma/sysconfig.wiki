@@ -1,18 +1,16 @@
-Download 64 bit images :
+### Links
 
-https://downloads.raspberrypi.org/raspios_arm64/images/
-
-Forum :
-
-https://forums.raspberrypi.com/search.php?search_id=newposts
-
-Sources :
-
+https://forums.raspberrypi.com/search.php?search_id=newposts \
+https://downloads.raspberrypi.org/raspios_arm64/images/ \
 https://github.com/raspberrypi \
 https://github.com/raspberrypi-ui
 
-
-# Linux Startup Sequence
+### LxSession settings
+```
+/etc/xdg/lxsession/LXDE-pi/autostart
+/etc/xdg/lxsession/LXDE-pi/desktop.conf
+```
+### Linux Startup Sequence
 
 * Xubuntu / Xorg
 
