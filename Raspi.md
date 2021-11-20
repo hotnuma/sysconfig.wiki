@@ -5,6 +5,13 @@ https://downloads.raspberrypi.org/raspios_arm64/images/ \
 https://github.com/raspberrypi \
 https://github.com/raspberrypi-ui
 
+### LXDE configuration
+
+/etc/xdg/lxsession/LXDE-pi \
+~./config/lxsession
+
+openbox --reconfigure
+
 ### LxSession settings
 ```
 /etc/xdg/lxsession/LXDE-pi/autostart
