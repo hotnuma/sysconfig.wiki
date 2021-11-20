@@ -5,6 +5,11 @@ https://downloads.raspberrypi.org/raspios_arm64/images/ \
 https://github.com/raspberrypi \
 https://github.com/raspberrypi-ui
 
+### Change host name
+```
+sudo raspi-config
+```
+
 ### LXDE configuration
 
 /etc/xdg/lxsession/LXDE-pi \
