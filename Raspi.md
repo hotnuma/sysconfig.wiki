@@ -10,3 +10,11 @@ https://github.com/raspberrypi-ui
 /etc/xdg/lxsession/LXDE-pi/autostart
 /etc/xdg/lxsession/LXDE-pi/desktop.conf
 ```
+
+### Firefox configuration
+
+https://forums.raspberrypi.com/viewtopic.php?t=313246 \
+https://forums.raspberrypi.com/viewtopic.php?t=321212 \
+https://forum.manjaro.org/t/new-mesa-drivers/39735 \
+https://forum.manjaro.org/t/firefox-webrender-pi4-400/63702
+
