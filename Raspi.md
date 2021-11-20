@@ -24,7 +24,10 @@ openbox --reconfigure
 
 about:config
 ```
+browser.sessionstore.resume_from_crash false
 layers.acceleration.force-enabled true
+gpu process
+gpu enabled
 ```
 References : 
 
