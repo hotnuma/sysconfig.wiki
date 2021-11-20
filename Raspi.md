@@ -2,8 +2,9 @@
 
 https://forums.raspberrypi.com/search.php?search_id=newposts \
 https://downloads.raspberrypi.org/raspios_arm64/images/ \
-https://github.com/raspberrypi \
-https://github.com/raspberrypi-ui
+https://github.com/orgs/raspberrypi/repositories \
+https://github.com/orgs/raspberrypi-ui/repositories \
+https://github.com/orgs/RPi-Distro/repositories
 
 #### Change host name
 ```
