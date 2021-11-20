@@ -10,7 +10,7 @@ https://github.com/raspberrypi-ui
 sudo raspi-config
 ```
 
-### LXDE configuration
+#### LXDE configuration
 
 ~./config/lxsession \
 ~./config/openbox
@@ -19,7 +19,7 @@ Reload openbox config :
 ```
 openbox --reconfigure
 ```
-### Firefox configuration
+#### Firefox configuration
 
 about:config
 ```
