@@ -13,6 +13,12 @@ https://github.com/raspberrypi-ui
 
 ### Firefox configuration
 
+about:config
+```
+layers.acceleration.force-enabled true
+```
+References : 
+
 https://forums.raspberrypi.com/viewtopic.php?t=313246 \
 https://forums.raspberrypi.com/viewtopic.php?t=321212 \
 https://forum.manjaro.org/t/new-mesa-drivers/39735 \
