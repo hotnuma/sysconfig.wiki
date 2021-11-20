@@ -12,17 +12,13 @@ sudo raspi-config
 
 ### LXDE configuration
 
-/etc/xdg/lxsession/LXDE-pi \
-~./config/lxsession
+~./config/lxsession \
+~./config/openbox
 
+Reload openbox config : 
+```
 openbox --reconfigure
-
-### LxSession settings
 ```
-/etc/xdg/lxsession/LXDE-pi/autostart
-/etc/xdg/lxsession/LXDE-pi/desktop.conf
-```
-
 ### Firefox configuration
 
 about:config
