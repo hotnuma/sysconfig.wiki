@@ -13,7 +13,7 @@ https://wiki.debian.org/RaspberryPi/
     ```
 * Read firmware version : 
     ```
-    sudo vcgencmd version
+    vcgencmd version
     ```
 * Release notes : 
 
