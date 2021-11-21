@@ -2,6 +2,8 @@ Sysconfig Notes (WIP)
 
 [freedesktop](https://specifications.freedesktop.org/)
 
+[XDG_CONFIG_DIRS](https://askubuntu.com/questions/1179729/where-is-xdg-config-dirs-set)
+
 #### Themes
 
 * CSS pre-processor
