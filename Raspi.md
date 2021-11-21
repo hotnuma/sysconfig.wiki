@@ -7,7 +7,11 @@ https://github.com/orgs/RPi-Distro/repositories \
 https://downloads.raspberrypi.org/raspios_arm64/images/ \
 https://wiki.debian.org/RaspberryPi/
 
-* Firmware version : 
+* Read kernel version : 
+    ```
+    uname -a
+    ```
+* Read firmware version : 
     ```
     sudo /opt/vc/bin/vcgencmd version
     ```
