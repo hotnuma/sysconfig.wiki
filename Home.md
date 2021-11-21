@@ -10,3 +10,7 @@ Sysconfig Notes (WIP)
 
 [Comment désactiver at-spi2 (a11y) proprement ? (Contourné) / Autres logiciels et problèmes généraux / Forum Ubuntu-fr.org](https://forum.ubuntu-fr.org/viewtopic.php?id=2004988)
 
+[Can I turn off the auto-hiding of scrollbars ? / Desktop / Xfce Forums](https://forum.xfce.org/viewtopic.php?id=9540)
+
+[How do I disable overlay scrollbars? - Ask Ubuntu](https://askubuntu.com/questions/34214/how-do-i-disable-overlay-scrollbars)
+
