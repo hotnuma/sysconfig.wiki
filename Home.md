@@ -1,5 +1,7 @@
 Sysconfig Notes (WIP)
 
+[freedesktop](https://specifications.freedesktop.org/)
+
 #### Themes
 
 * CSS pre-processor
