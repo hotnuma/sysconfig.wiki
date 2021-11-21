@@ -7,7 +7,9 @@ https://github.com/orgs/RPi-Distro/repositories \
 https://downloads.raspberrypi.org/raspios_arm64/images/ \
 https://wiki.debian.org/RaspberryPi/
 
-#### Change host name
+#### Configuration
+
+Change hostname, disable xcompmgr...
 ```
 sudo raspi-config
 ```
