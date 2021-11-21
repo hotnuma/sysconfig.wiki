@@ -4,7 +4,8 @@ https://forums.raspberrypi.com/search.php?search_id=newposts \
 https://github.com/orgs/raspberrypi/repositories \
 https://github.com/orgs/raspberrypi-ui/repositories \
 https://github.com/orgs/RPi-Distro/repositories \
-https://downloads.raspberrypi.org/raspios_arm64/images/
+https://downloads.raspberrypi.org/raspios_arm64/images/ \
+https://wiki.debian.org/RaspberryPi/
 
 #### Change host name
 ```
