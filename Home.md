@@ -1,5 +1,19 @@
 Sysconfig Notes (WIP)
 
+#### Themes
+
+* CSS pre-processor
+
+    sassc
+
+theme based on Adwaita
+[Theme Adwaita based](https://askubuntu.com/questions/1170151/help-creating-a-new-theme-based-on-adwaita)
+
+Gtk-Theming-Guide
+[Theme Guide](https://github.com/surajmandalcell/Gtk-Theming-Guide/blob/master/creating_gtk_themes.md)
+
+#### Xorg
+
 [X11 - Xorg set the screen background or wallpaper](https://revadig.blogspot.com/2017/09/x11-xorg-set-screen-background-or.html)
 
 [Set wallpaper without a program? / Newbie Corner / Arch Linux Forums](https://bbs.archlinux.org/viewtopic.php?id=119049)
