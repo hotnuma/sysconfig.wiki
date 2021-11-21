@@ -51,3 +51,19 @@ https://forums.raspberrypi.com/viewtopic.php?t=321212 \
 https://forum.manjaro.org/t/new-mesa-drivers/39735 \
 https://forum.manjaro.org/t/firefox-webrender-pi4-400/63702
 
+#### Bugs
+
+There's screen tearing with recent firmwares.
+
+* Tearing free firmware
+```
+Jun 24 2021 17:24:58 
+Copyright (c) 2012 Broadcom
+version 65aff9e0bea5b64c530db52aa4497e809fdf22c8 (clean) (release) (start)
+Linux raspberrypi 5.10.44-v8+ #1429 SMP PREEMPT Fri Jun 25 10:03:37 BST 2021 aarch64 GNU/Linux
+```
+
+* Revert to working firmware
+```
+sudo rpi-update 6e61ab523f0a9d2fbb4319f6f6430d4c13203c0e
+```
