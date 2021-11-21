@@ -38,3 +38,5 @@ Sysconfig Notes (WIP)
     sudo apt update
     sudo apt install firefox-esr
 
+[XBindKeys](https://www.nongnu.org/xbindkeys/xbindkeys.fr.html)
+
