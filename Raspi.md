@@ -8,9 +8,9 @@ https://downloads.raspberrypi.org/raspios_arm64/images/
 
 #### CPU governor
 
-    [cpu-frequtils](https://doc.ubuntu-fr.org/cpu-frequtils)
+[cpu-frequtils](https://doc.ubuntu-fr.org/cpu-frequtils)
 
-    https://raspberrypi.stackexchange.com/questions/9034/how-to-change-the-default-governor
+https://raspberrypi.stackexchange.com/questions/9034/how-to-change-the-default-governor
 
 #### Change host name
 ```
