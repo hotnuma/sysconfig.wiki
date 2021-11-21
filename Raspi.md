@@ -6,6 +6,12 @@ https://github.com/orgs/raspberrypi-ui/repositories \
 https://github.com/orgs/RPi-Distro/repositories \
 https://downloads.raspberrypi.org/raspios_arm64/images/
 
+#### CPU governor
+
+    [cpu-frequtils](https://doc.ubuntu-fr.org/cpu-frequtils)
+
+    https://raspberrypi.stackexchange.com/questions/9034/how-to-change-the-default-governor
+
 #### Change host name
 ```
 sudo raspi-config
