@@ -6,3 +6,7 @@ Sysconfig Notes (WIP)
 
 [set wallpaper on X11 | documentacoes.wordpess.com](https://documentacoes.wordpress.com/2015/06/05/set-wallpaper-on-x11/)
 
+[How to uninstall or remove at-spi2-core software package from Ubuntu 17.04 (Zesty Zapus)](https://www.thelinuxfaq.com/ubuntu/ubuntu-17-04-zesty-/at-spi2-core?type=uninstall)
+
+[Comment désactiver at-spi2 (a11y) proprement ? (Contourné) / Autres logiciels et problèmes généraux / Forum Ubuntu-fr.org](https://forum.ubuntu-fr.org/viewtopic.php?id=2004988)
+
