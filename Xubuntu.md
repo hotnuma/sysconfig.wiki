@@ -1,4 +1,4 @@
-### Linux Startup Sequence
+### Startup Sequence
 
 * Xubuntu / Xorg
 
