@@ -7,6 +7,19 @@ https://github.com/orgs/RPi-Distro/repositories \
 https://downloads.raspberrypi.org/raspios_arm64/images/ \
 https://wiki.debian.org/RaspberryPi/
 
+### Startup Sequence
+```
+/sbin/ini
+    
+   graphical.target
+     lightdm
+        Xorg
+        lightdm --session-child
+            xfce4-session
+    
+    agetty
+    systemd/systemd --user
+```
 * Read kernel version : 
     ```
     uname -a
