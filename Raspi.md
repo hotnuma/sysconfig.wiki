@@ -20,6 +20,9 @@ https://wiki.debian.org/RaspberryPi/
     agetty
     systemd/systemd --user
 ```
+config files : /etc/lightdm/lightdm.conf
+
+
 * Read kernel version : 
     ```
     uname -a
