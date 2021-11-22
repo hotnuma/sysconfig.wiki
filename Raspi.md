@@ -7,7 +7,7 @@ https://github.com/orgs/RPi-Distro/repositories \
 https://downloads.raspberrypi.org/raspios_arm64/images/ \
 https://wiki.debian.org/RaspberryPi/
 
-### Startup Sequence
+#### Startup Sequence
 ```
 /sbin/ini
     
