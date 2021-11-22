@@ -20,8 +20,8 @@ https://wiki.debian.org/RaspberryPi/
     agetty
     systemd/systemd --user
 ```
-config files : /etc/lightdm/lightdm.conf
-
+config files : /etc/lightdm/lightdm.conf \
+sessions : /usr/share/xsessions
 
 * Read kernel version : 
     ```
