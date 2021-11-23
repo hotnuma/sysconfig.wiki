@@ -23,6 +23,11 @@ https://wiki.debian.org/RaspberryPi/
 config files : /etc/lightdm/lightdm.conf \
 sessions : /usr/share/xsessions
 
+#### Backup SD card
+```
+dd if=/dev/sdc of=/path/to/my_backup.img bs=4M
+```
+
 * Read kernel version : 
     ```
     uname -a
