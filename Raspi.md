@@ -36,7 +36,7 @@ https://wiki.debian.org/RaspberryPi/
 ```
 #### System configuration
 
-config files : /etc/lightdm/lightdm.conf \
+lightdm : /etc/lightdm/lightdm.conf \
 sessions : /usr/share/xsessions
 
 ~./config/lxsession \
