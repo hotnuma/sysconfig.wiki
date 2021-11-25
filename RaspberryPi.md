@@ -48,13 +48,20 @@ session : /usr/share/xsessions/lightdm-xsession.desktop \
 /usr/share/xgreeters \
 /etc/X11/Xsession.d
 
+#### Openbox
+
+* switch back to openbox
+    ```
+    change mutter into openbox
+    ~/config/lxsession/LXDE-pi/desktop.conf
+    ```
 * Reload openbox config : 
-```
-openbox --reconfigure
-```
+    ```
+    openbox --reconfigure
+    ```
 #### Raspi configuration
 
-Change hostname, disable xcompmgr etc...
+Change hostname, disable xcompmgr, etc...
 ```
 sudo raspi-config
 ```
