@@ -37,7 +37,8 @@ https://wiki.debian.org/RaspberryPi/
 #### System configuration
 
 lightdm : /etc/lightdm/lightdm.conf \
-sessions : /usr/share/xsessions
+sessions : /usr/share/xsessions \
+/usr/share/xgreeters
 
 ~./config/lxsession \
 ~./config/openbox
