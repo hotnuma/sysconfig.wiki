@@ -1,5 +1,28 @@
 Random temporary notes awaiting for clean-up.
 
+#### Bugs
+
+There's screen tearing with recent firmwares.
+
+* Tearing free firmware
+```
+Jun 24 2021 17:24:58 
+Copyright (c) 2012 Broadcom
+version 65aff9e0bea5b64c530db52aa4497e809fdf22c8 (clean) (release) (start)
+Linux raspberrypi 5.10.44-v8+ #1429 SMP PREEMPT Fri Jun 25 10:03:37 BST 2021 aarch64 GNU/Linux
+
+#### Links 
+
+https://forums.raspberrypi.com/viewtopic.php?t=313246 \
+https://forums.raspberrypi.com/viewtopic.php?t=321212 \
+https://forum.manjaro.org/t/new-mesa-drivers/39735 \
+https://forum.manjaro.org/t/firefox-webrender-pi4-400/63702
+
+#### Backup SD card
+```
+dd if=/dev/sdc of=/path/to/my_backup.img bs=4M
+```
+
 [freedesktop](https://specifications.freedesktop.org/)
 
 [XDG_CONFIG_DIRS](https://askubuntu.com/questions/1179729/where-is-xdg-config-dirs-set)
