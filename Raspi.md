@@ -7,7 +7,7 @@ https://github.com/orgs/RPi-Distro/repositories \
 https://downloads.raspberrypi.org/raspios_arm64/images/ \
 https://wiki.debian.org/RaspberryPi/
 
-#### System informations
+#### System informations
 
 * Read kernel version : 
     ```
@@ -34,15 +34,15 @@ https://wiki.debian.org/RaspberryPi/
     agetty
     systemd/systemd --user
 ```
+#### System configuration
+
 config files : /etc/lightdm/lightdm.conf \
 sessions : /usr/share/xsessions
-
-#### LXDE configuration
 
 ~./config/lxsession \
 ~./config/openbox
 
-Reload openbox config : 
+* Reload openbox config : 
 ```
 openbox --reconfigure
 ```
