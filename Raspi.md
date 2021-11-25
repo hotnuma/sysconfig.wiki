@@ -38,6 +38,7 @@ https://wiki.debian.org/RaspberryPi/
 
 lightdm : /etc/lightdm/lightdm.conf \
 session : /usr/share/xsessions/lightdm-xsession.desktop \
+/etc/xdg/lxsession/LXDE-pi \
 /usr/share/xgreeters \
 /etc/X11/Xsession.d
 
