@@ -1,4 +1,4 @@
-#### Links
+#### References
 
 https://forums.raspberrypi.com/search.php?search_id=newposts \
 https://github.com/orgs/raspberrypi/repositories \
@@ -24,14 +24,14 @@ https://wiki.debian.org/RaspberryPi/
 #### Startup Sequence
 ```
 /sbin/ini
+
+  graphical.target
+
+  lightdm
+    Xorg
+    lightdm --session-child 14 17
+      lxsession -s LXDE-pi -e LXDE
     
-   graphical.target
-     lightdm
-        Xorg
-        lightdm --session-child
-            xfce4-session
-    
-    agetty
     systemd/systemd --user
 ```
 #### System configuration
