@@ -37,7 +37,7 @@ https://wiki.debian.org/RaspberryPi/
 #### System configuration
 
 lightdm : /etc/lightdm/lightdm.conf \
-sessions : /usr/share/xsessions \
+session : /usr/share/xsessions/lightdm-xsession.desktop \
 /usr/share/xgreeters
 
 ~./config/lxsession \
