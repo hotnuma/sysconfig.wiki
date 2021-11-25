@@ -63,7 +63,7 @@ gpu enabled
 ```
 #### Raspi Firmware
 
-* Revert to working firmware
+* Revert to specific firmware using git commit hash
 ```
 sudo rpi-update 6e61ab523f0a9d2fbb4319f6f6430d4c13203c0e
 ```
