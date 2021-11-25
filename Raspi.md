@@ -38,12 +38,15 @@ https://wiki.debian.org/RaspberryPi/
 
 lightdm : /etc/lightdm/lightdm.conf \
 session : /usr/share/xsessions/lightdm-xsession.desktop \
-/etc/xdg/lxsession/LXDE-pi \
+/etc/xdg \
+/etc/xdg/lxsession/LXDE-pi/autostart \
+/etc/xdg/lxsession/LXDE-pi/desktop.conf \
+~/.config \
+~/.config/lxsession/LXDE-pi/autostart \
+~/.config/lxsession/LXDE-pi/desktop.conf \
+~./config/openbox \
 /usr/share/xgreeters \
 /etc/X11/Xsession.d
-
-~./config/lxsession \
-~./config/openbox
 
 * Reload openbox config : 
 ```
