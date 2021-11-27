@@ -71,8 +71,8 @@ about:config
 ```
 browser.sessionstore.resume_from_crash false
 layers.acceleration.force-enabled true
-gpu process
-gpu enabled
+layers.gpu-process.enabled true
+media.gpu-process-decoder true
 ```
 #### Raspi Firmware
 
