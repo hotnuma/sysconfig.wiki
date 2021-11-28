@@ -78,7 +78,5 @@ layers.acceleration.force-enabled true
 layers.gpu-process.enabled true
 media.gpu-process-decoder true
 ```
-https://forums.raspberrypi.com/viewtopic.php?t=313246 \
-https://forums.raspberrypi.com/viewtopic.php?t=321212
 
 
