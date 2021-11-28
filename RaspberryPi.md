@@ -61,11 +61,15 @@ session : /usr/share/xsessions/lightdm-xsession.desktop \
     ```
 #### Raspi configuration
 
-Change hostname, disable xcompmgr, etc...
+* Change hostname, disable xcompmgr
 ```
 sudo raspi-config
 ```
-#### Firefox configuration
+* Revert to specific firmware using git commit hash
+```
+sudo rpi-update 6e61ab523f0a9d2fbb4319f6f6430d4c13203c0e
+```
+#### Firefox
 
 about:config
 ```
@@ -74,9 +78,7 @@ layers.acceleration.force-enabled true
 layers.gpu-process.enabled true
 media.gpu-process-decoder true
 ```
-#### Raspi Firmware
+https://forums.raspberrypi.com/viewtopic.php?t=313246 \
+https://forums.raspberrypi.com/viewtopic.php?t=321212
 
-* Revert to specific firmware using git commit hash
-```
-sudo rpi-update 6e61ab523f0a9d2fbb4319f6f6430d4c13203c0e
-```
+
