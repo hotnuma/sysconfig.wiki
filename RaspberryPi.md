@@ -34,7 +34,9 @@ https://wiki.debian.org/RaspberryPi/
     
     systemd/systemd --user
 ```
-#### System configuration
+#### LightDM
+
+`lightdm --show-config`
 
 lightdm : /etc/lightdm/lightdm.conf
 ```ini
