@@ -36,6 +36,21 @@ https://wiki.debian.org/RaspberryPi/
 ```
 #### System configuration
 
+lightdm : /etc/lightdm/lightdm.conf
+
+```ini
+[LightDM]
+
+[Seat:*]
+greeter-session=pi-greeter
+greeter-hide-users=false
+display-setup-script=/usr/share/dispsetup.sh
+autologin-user=pi
+
+[XDMCPServer]
+[VNCServer]
+```
+
 default session : /usr/share/xsessions/lightdm-xsession.desktop
 
 
