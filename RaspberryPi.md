@@ -53,6 +53,7 @@ autologin-user=pi
 
 default session : /usr/share/xsessions/lightdm-xsession.desktop
 
+startup script : /usr/bin/startlxde-pi
 
 #### Openbox
 
