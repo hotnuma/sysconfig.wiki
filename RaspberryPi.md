@@ -59,7 +59,7 @@ Exec=default
 Icon=
 Type=Application
 ```
-defautl session :
+default session :
 
 https://askubuntu.com/questions/77191/how-can-i-use-lightdm-for-user-defined-sessions
 
