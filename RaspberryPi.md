@@ -37,7 +37,6 @@ https://wiki.debian.org/RaspberryPi/
 #### System configuration
 
 lightdm : /etc/lightdm/lightdm.conf
-
 ```ini
 [LightDM]
 
@@ -52,7 +51,14 @@ autologin-user=pi
 ```
 
 default session : /usr/share/xsessions/lightdm-xsession.desktop
-
+```ini
+[Desktop Entry]
+Version=1.0
+Name=Default Xsession
+Exec=default
+Icon=
+Type=Application
+```
 startup script : /usr/bin/startlxde-pi
 
 #### Openbox
