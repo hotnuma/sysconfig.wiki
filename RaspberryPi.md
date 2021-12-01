@@ -78,6 +78,10 @@ DESKTOP_SESSION=LXDE-pi
 
 startup script : /usr/bin/startlxde-pi
 
+#### Application menu
+
+```/etc/xdg/menus/lxde-pi-applications.menu```
+
 #### Openbox
 
 * switch back to openbox
