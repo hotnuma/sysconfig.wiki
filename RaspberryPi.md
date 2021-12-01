@@ -52,7 +52,14 @@ autologin-user=pi
 [VNCServer]
 ```
 
-default session : /usr/share/xsessions/lightdm-xsession.desktop
+default session : 
+
+~/.dmrc
+```ini
+[Desktop]
+Session=lightdm-xsession
+```
+/usr/share/xsessions/lightdm-xsession.desktop
 ```ini
 [Desktop Entry]
 Version=1.0
