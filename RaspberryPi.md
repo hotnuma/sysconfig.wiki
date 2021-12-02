@@ -84,11 +84,12 @@ startup script : /usr/bin/startlxde-pi
 
 #### Openbox
 
-* switch back to openbox
-    ```
-    change mutter into openbox
-    ~/config/lxsession/LXDE-pi/desktop.conf
-    ```
+Set openbox in `~/config/lxsession/LXDE-pi/desktop.conf`
+
+```ini
+[Session]
+window_manager=openbox
+```
 * Reload openbox config : 
     ```
     openbox --reconfigure
