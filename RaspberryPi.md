@@ -113,27 +113,4 @@ layers.acceleration.force-enabled true
 layers.gpu-process.enabled true
 media.gpu-process-decoder true
 ```
-#### Raspi Bugs
-
-* Mutter
-```
-(mutter:2044): Clutter-WARNING **: 07:06:58.281: Bogus presentation time 0 travelled back in time, using current time.
-
-(mutter:2044): Clutter-WARNING **: 07:07:28.733: Can't update stage views actor MetaStage is on because it needs an allocation.
-
-(mutter:2044): Clutter-WARNING **: 07:07:28.734: Can't update stage views actor MetaWindowGroup is on because it needs an allocation.
-
-(mutter:2044): Clutter-WARNING **: 07:07:28.734: Can't update stage views actor MetaWindowActorX11 is on because it needs an allocation.
-```
-There's screen tearing with recent firmwares.
-
-* Pixel wrap bug fix
-```
-Jun 24 2021 17:24:58 
-Copyright (c) 2012 Broadcom
-version 65aff9e0bea5b64c530db52aa4497e809fdf22c8 (clean) (release) (start)
-Linux raspberrypi 5.10.44-v8+ #1429 SMP PREEMPT Fri Jun 25 10:03:37 BST 2021 aarch64 GNU/Linux
-```
-
-
 
