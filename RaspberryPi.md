@@ -84,7 +84,13 @@ startup script : /usr/bin/startlxde-pi
 
 #### Openbox
 
-Set openbox in `~/config/lxsession/LXDE-pi/desktop.conf`
+openbox is set in `~/config/lxsession/LXDE-pi/desktop.conf` using a wrapper script.
+
+```cat /usr/bin/openbox-lxde-pi 
+#!/bin/sh
+exec openbox --config-file $XDG_CONFIG_HOME/openbox/lxde-pi-rc.xml $@
+```
+The default config file should be `/home/pi/.config/openbox/lxde-pi-rc.xml` but it's possible to set openbox in `desktop.conf` and use `/home/pi/.config/openbox/rc.xml`
 
 ```ini
 [Session]
