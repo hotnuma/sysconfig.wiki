@@ -103,6 +103,8 @@ window_manager=openbox
     ```
 #### Raspi configuration
 
+https://www.raspberrypi.com/documentation/computers/os.html
+
 * Change hostname, disable xcompmgr
 ```
 sudo raspi-config
@@ -110,6 +112,11 @@ sudo raspi-config
 * Revert to specific firmware using git commit hash
 ```
 sudo rpi-update 6e61ab523f0a9d2fbb4319f6f6430d4c13203c0e
+```
+* Revert to stable firmware
+```
+sudo apt update
+sudo apt install --reinstall libraspberrypi0 libraspberrypi-{bin,dev,doc} raspberrypi-bootloader raspberrypi-kernel
 ```
 #### Firefox
 
