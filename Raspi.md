@@ -15,16 +15,12 @@ https://github.com/librerpi/rpi-open-firmware
 
 #### System informations
 
-* Read kernel version : 
+* Read kernel and firmware version : 
     ```
-    uname -a
-    ```
-* Read firmware version : 
-    ```
-    vcgencmd version
+    uname -a && vcgencmd version
     ```
 * Release notes : 
-
+    
     https://downloads.raspberrypi.org/raspios_armhf/release_notes.txt
 
 #### Startup Sequence
