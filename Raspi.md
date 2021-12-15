@@ -119,13 +119,3 @@ sudo rpi-update 6e61ab523f0a9d2fbb4319f6f6430d4c13203c0e
 sudo apt update
 sudo apt install --reinstall libraspberrypi0 libraspberrypi-{bin,dev,doc} raspberrypi-bootloader raspberrypi-kernel
 ```
-#### Firefox
-
-about:config
-```
-browser.sessionstore.resume_from_crash false
-layers.acceleration.force-enabled true
-layers.gpu-process.enabled true
-media.gpu-process-decoder true
-```
-
