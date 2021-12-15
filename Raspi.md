@@ -8,6 +8,7 @@ https://github.com/orgs/raspberrypi/repositories \
 https://github.com/orgs/raspberrypi-ui/repositories \
 https://github.com/orgs/RPi-Distro/repositories \
 https://downloads.raspberrypi.org/raspios_arm64/images/ \
+https://github.com/WiringPi \
 https://wiki.debian.org/RaspberryPi/ \
 https://www.fsf.org/resources/hw/single-board-computers \
 https://github.com/librerpi/rpi-open-firmware
