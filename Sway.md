@@ -10,3 +10,8 @@
     }
 
     ```
+
+### Build labwc
+
+sudo pacman -S wayland-protocols
+
