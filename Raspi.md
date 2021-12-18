@@ -19,6 +19,13 @@ https://github.com/librerpi/rpi-open-firmware
     ```
     uname -a && vcgencmd version
     ```
+
+* Read CPU temperature
+
+    ```
+    vcgencmd measure_temp
+    ```
+
 * Release notes : 
     
     https://downloads.raspberrypi.org/raspios_armhf/release_notes.txt
