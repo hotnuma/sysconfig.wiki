@@ -2,11 +2,15 @@
 
 ### Sway
 
-    To change keyboard layout edit ~/.config/sway/config and append keyboard config for example :
+https://forum.manjaro.org/t/sway-community-edition-preview/48044
+
+* Minimal setup
+    
+    https://forum.manjaro.org/t/vanilla-sway-install-login-manager/76476/5 \    
+    https://gitlab.manjaro.org/manjaro-arm/applications/arm-profiles/-/blob/master/editions/sway
+
+* Change keyboard layout in `~/.config/sway/config`
     
     ```
-    input * {
-        xkb_layout "fr"
-    }
-
+    input * {xkb_layout "fr"}
     ```
