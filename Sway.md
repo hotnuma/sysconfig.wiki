@@ -1,6 +1,27 @@
 **[ [Home](https://github.com/hotnuma/sysconfig/wiki/Home) | [Raspi](https://github.com/hotnuma/sysconfig/wiki/Raspi) | Sway | [Xubuntu](https://github.com/hotnuma/sysconfig/wiki/Xubuntu) ]**
 
-### Sway
+#### Manjaro
+
+* Install desktop
+    
+    https://wiki.manjaro.org/index.php/Install_Desktop_Environments
+
+* Switchings branches
+    
+    https://wiki.manjaro.org/index.php/Switching_Branches
+    
+    ```
+    sudo pacman-mirrors --api --set-branch testing
+    sudo pacman-mirrors --fasttrack 5 && sudo pacman -Syyu
+    ```
+
+* Get current branch
+    
+    ```
+    pacman-mirrors --get-branch 
+    ```
+
+#### Sway
 
 https://forum.manjaro.org/t/sway-community-edition-preview/48044
 
