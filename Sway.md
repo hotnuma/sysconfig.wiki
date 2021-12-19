@@ -6,8 +6,9 @@ https://forum.manjaro.org/t/sway-community-edition-preview/48044
 
 * Minimal setup
     
-    https://forum.manjaro.org/t/vanilla-sway-install-login-manager/76476/5 \    
-    https://gitlab.manjaro.org/manjaro-arm/applications/arm-profiles/-/blob/master/editions/sway
+    https://forum.manjaro.org/t/vanilla-sway-install-login-manager/76476/5  
+    https://gitlab.manjaro.org/manjaro-arm/applications/arm-profiles/-/blob/master/editions/sway  
+    https://gitlab.manjaro.org/manjaro-arm/applications/arm-profiles/-/tree/master/overlays/sway/etc
 
 * Change keyboard layout in `~/.config/sway/config`
     
