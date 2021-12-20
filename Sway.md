@@ -8,7 +8,8 @@
 
 * Autologin
     
-    https://forum.manjaro.org/t/raspberry-pi-autologin-in-sway/43039/5
+    https://forum.manjaro.org/t/raspberry-pi-autologin-in-sway/43039/5  
+    https://serverfault.com/questions/840996/
     
     ```
     sudo systemctl edit getty@tty1
