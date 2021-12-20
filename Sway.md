@@ -15,14 +15,14 @@
     sudo systemctl edit getty@tty1
     ```
 
-    after line 3 copy/paste, replace ‘user’ with your user name:
+    After line 3 copy/paste, replace ‘user’ with your user name :
     ```
     [Service]
     ExecStart=
     ExecStart=-/usr/bin/agetty --autologin user --noclear %I $TERM
     ```
 
-    add to your ~/.bash_profile
+    Add to your ~/.bash_profile
     ```
     if [ -z $DISPLAY ] && [ “$(tty)” = “/dev/tty1” ]; then
     exec sway
