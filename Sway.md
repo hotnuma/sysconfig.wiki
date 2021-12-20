@@ -6,6 +6,28 @@
     
     https://wiki.manjaro.org/index.php/Install_Desktop_Environments
 
+* Autologin
+    
+    https://forum.manjaro.org/t/raspberry-pi-autologin-in-sway/43039/5
+    
+    ```
+    sudo systemctl edit getty@tty1
+    ```
+
+    after line 3 copy/paste, replace ‘user’ with your user name:
+    ```
+    [Service]
+    ExecStart=
+    ExecStart=-/usr/bin/agetty --autologin user --noclear %I $TERM
+    ```
+
+    add to your ~/.bash_profile
+    ```
+    if [ -z $DISPLAY ] && [ “$(tty)” = “/dev/tty1” ]; then
+    exec sway
+    fi
+    ```
+
 * Switchings branches
     
     https://wiki.manjaro.org/index.php/Switching_Branches
