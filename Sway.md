@@ -32,17 +32,16 @@
 * Switchings branches
     
     https://wiki.manjaro.org/index.php/Switching_Branches
-
+    
+    Testing
     ```
     sudo pacman-mirrors -aS testing && sudo pacman -Syyu
     ```
-    or 
-
+    
+    Unstable
     ```
-    sudo pacman-mirrors --api --set-branch testing
-    sudo pacman-mirrors --fasttrack 5 && sudo pacman -Syyu
+    sudo pacman-mirrors -aS unstable && sudo pacman -Syyu
     ```
-
 * Get current branch
     
     ```
