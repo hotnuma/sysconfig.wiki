@@ -29,6 +29,8 @@
     fi
     ```
 
+#### Packages
+
 * Switchings branches
     
     https://wiki.manjaro.org/index.php/Switching_Branches
@@ -42,13 +44,12 @@
     ```
     sudo pacman-mirrors -aS unstable && sudo pacman -Syyu
     ```
+    
 * Get current branch
     
     ```
     pacman-mirrors --get-branch 
     ```
-
-#### Packages
 
 * Install without confirmation
     
