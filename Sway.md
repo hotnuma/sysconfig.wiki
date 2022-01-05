@@ -48,6 +48,16 @@
     pacman-mirrors --get-branch 
     ```
 
+#### Packages
+
+* Install without confirmation
+    
+    https://unix.stackexchange.com/questions/52277/
+    
+    ```
+    pacman --noconfirm -S package-name
+    ```
+
 #### Sway
 
 https://forum.manjaro.org/t/sway-community-edition-preview/48044
