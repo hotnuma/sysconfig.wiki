@@ -1,6 +1,6 @@
 **[ [Home](https://github.com/hotnuma/sysconfig/wiki/Home) | Manjaro | [Raspi](https://github.com/hotnuma/sysconfig/wiki/Raspi) | [Xubuntu](https://github.com/hotnuma/sysconfig/wiki/Xubuntu) ]**
 
-#### Manjaro
+#### Setup
 
 * Install desktop
     
