@@ -1,4 +1,4 @@
-**[ [Home](https://github.com/hotnuma/sysconfig/wiki/Home) | [Raspi](https://github.com/hotnuma/sysconfig/wiki/Raspi) | Sway | [Xubuntu](https://github.com/hotnuma/sysconfig/wiki/Xubuntu) ]**
+**[ [Home](https://github.com/hotnuma/sysconfig/wiki/Home) | Manjaro | [Raspi](https://github.com/hotnuma/sysconfig/wiki/Raspi) | [Xubuntu](https://github.com/hotnuma/sysconfig/wiki/Xubuntu) ]**
 
 #### Manjaro
 
