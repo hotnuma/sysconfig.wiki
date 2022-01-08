@@ -1,4 +1,4 @@
-**[ [Home](https://github.com/hotnuma/sysconfig/wiki/Home) | Raspi | [Manjaro](https://github.com/hotnuma/sysconfig/wiki/Manjaro) | [Xubuntu](https://github.com/hotnuma/sysconfig/wiki/Xubuntu) ]**
+**[ [Home](https://github.com/hotnuma/sysconfig/wiki/Home) | [Manjaro](https://github.com/hotnuma/sysconfig/wiki/Manjaro) | Raspi | [Xubuntu](https://github.com/hotnuma/sysconfig/wiki/Xubuntu) ]**
 
 #### References
 
