@@ -12,6 +12,15 @@
 
 #### Packages
 
+* Check if a package is installed using pacman
+    
+    https://stackoverflow.com/questions/22681578/  
+    https://stackoverflow.com/questions/26274415/
+    
+    ```
+    pacman -Ss mesa | grep installed
+    ```
+
 * Switchings branches
     
     https://wiki.manjaro.org/index.php/Switching_Branches
