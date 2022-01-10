@@ -6,10 +6,12 @@
     
     https://wiki.manjaro.org/index.php/Install_Desktop_Environments
     
-    https://forum.manjaro.org/t/vanilla-sway-install-login-manager/76476/5  
-    https://gitlab.manjaro.org/manjaro-arm/applications/arm-profiles/-/blob/master/editions/sway  
-    https://gitlab.manjaro.org/manjaro-arm/applications/arm-profiles/-/tree/master/overlays/sway/etc
+    https://archlinux.org/groups/x86_64/lxde-gtk3/
 
+    https://forum.manjaro.org/t/vanilla-sway-install-login-manager/76476/5  
+    https://gitlab.manjaro.org/manjaro-arm/applications/arm-profiles/-/blob/master/editions/  
+    https://gitlab.manjaro.org/manjaro-arm/applications/arm-profiles/-/tree/master/overlays/
+    
 #### Packages
 
 * Check if a package is installed using pacman
