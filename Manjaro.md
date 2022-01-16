@@ -1,9 +1,9 @@
 **[ [Home](https://github.com/hotnuma/sysconfig/wiki/Home) | Manjaro | [Raspi](https://github.com/hotnuma/sysconfig/wiki/Raspi) | [Xubuntu](https://github.com/hotnuma/sysconfig/wiki/Xubuntu) ]**
 
 #### References
-    
-    https://forum.manjaro.org/latest  
-    https://github.com/arindas/manjarno
+
+https://forum.manjaro.org/latest  
+https://github.com/arindas/manjarno
 
 #### Setup
 
