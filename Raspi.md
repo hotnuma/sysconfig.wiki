@@ -127,3 +127,8 @@ sudo rpi-update 6e61ab523f0a9d2fbb4319f6f6430d4c13203c0e
 sudo apt update
 sudo apt install --reinstall libraspberrypi0 libraspberrypi-{bin,dev,doc} raspberrypi-bootloader raspberrypi-kernel
 ```
+#### Other
+
+* Firefox
+    
+    https://forums.raspberrypi.com/viewtopic.php?t=336756#p2015599  
